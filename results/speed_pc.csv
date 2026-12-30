@@ -1,0 +1,6 @@
+dataset,model,fps_gpu,latency_gpu_ms,fps_cpu,latency_cpu_ms
+KITTI,YOLO26n,70.6,14.17,11.1,89.79
+KITTI,YOLOv8n,110.7,9.03,11.3,88.39
+VisDrone,YOLO26n,73.4,13.61,11.1,90.47
+VisDrone,YOLOv8n,109.0,9.17,11.1,89.89
+synthetic 320x320,SSDLite,51.6,19.36,21.1,47.32

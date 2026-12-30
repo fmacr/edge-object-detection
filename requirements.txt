@@ -1,0 +1,7 @@
+ultralytics
+torch
+numpy
+pandas
+opencv-python
+scipy
+matplotlib>=3.8

@@ -51,6 +51,8 @@ flowchart LR
 
 <img src="assets/setup_gui.png" alt="Setup window with model, brightness, line position and duration controls" width="480">
 
+To build and run it, see the [hardware setup guide](docs/setup.md).
+
 ## Accuracy on the test sets (PC)
 
 | Dataset | Model | mAP@50 | mAP@50-95 | Precision | Recall |
@@ -84,6 +86,7 @@ This was an exploratory study on KITTI, using L1 magnitude pruning on the convol
 | [`src/hailo/compile_hailo.py`](src/hailo/compile_hailo.py) | ONNX to HEF: parsing, INT8 quantization and compilation |
 | [`src/raspberry_pi/inference.py`](src/raspberry_pi/inference.py) | Hailo-8 inference and decoding for YOLO26n and YOLOv8n |
 | [`src/raspberry_pi/live_counter.py`](src/raspberry_pi/live_counter.py) | Live detection, tracking and counting |
+| [`docs/setup.md`](docs/setup.md) | Parts list, assembly and software for the Raspberry Pi |
 | [`docs/methodology.md`](docs/methodology.md) | Data splits, training settings, compilation and measurement protocol |
 | [`results/`](results) | Benchmark results as CSV files |
 | [`make_figures.py`](make_figures.py) | Rebuilds the charts from the CSV files |
